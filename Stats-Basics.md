@@ -19,3 +19,19 @@ Middle numbers are 3 and 4. Median will be (3 + 5) / 2 = 4
 
 Median will be 2.5 .That is add (3 + 5) / 2.
 
+
+### Mode
+Number appears most often in a sorted list.
+
+**Example**: 2 3 3 5 7 . Mode is 3 (Single mode)
+
+**Example**: 2 3 3 5 5 7 . Modes are 3 5 (Bi mode)
+
+**Example**: 2 3 3 5 5 7 7 . Modes are 3 5 7 (Multi mode)
+
+
+
+
+
+
+

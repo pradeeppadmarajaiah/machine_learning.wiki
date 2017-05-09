@@ -30,7 +30,7 @@ Number appears most often in a sorted list.
 **Example**: 2 3 3 5 5 7 7 . Modes are 3 5 7 (Multi mode)
 
 
-
+## TODO : Variance , Standard Deviation
 
 
 

@@ -29,9 +29,17 @@ Number appears most often in a sorted list.
 
 **Example**: 2 3 3 5 5 7 7 . Modes are 3 5 7 (Multi mode)
 
+### Variance 
+Average of squared differences from the Mean
 
-## TODO : Variance , Standard Deviation
+**Example**: 3 8 9 40 
 
+**Mean**= (3+8+9+20)/4 = 10
 
+**Variance** = ((3-10)^2 + (8-10)^2+ (9-10)^2+ (4-10)^2 ) / 10 =(49+4+1+36) /10 = **9**
 
+### Standard deviation
+sqrt of variance
+
+**Standard deviation** = sqrt (Variance) = sqrt (9) =3
 

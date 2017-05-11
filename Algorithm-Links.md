@@ -28,3 +28,8 @@
 * https://www.youtube.com/watch?v=XJ3194AmH40
 * https://courses.bigdatauniversity.com/courses/course-v1:BigDataUniversity+ML0101EN+2016_T3/courseware/89227024130b43f684d95376901b65c8/11a3b100fcc84035b6244997e362cde3/
 
+
+### dbscan (Density-Based clustering) (Unsupervised Learning)
+* https://courses.bigdatauniversity.com/courses/course-v1:BigDataUniversity+ML0101EN+2016_T3/courseware/89227024130b43f684d95376901b65c8/b1e5a1476871427faf54d47068399534/
+
+

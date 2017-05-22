@@ -43,3 +43,8 @@ sqrt of variance
 
 **Standard deviation** = sqrt (Variance) = sqrt (9) =3
 
+### Co-efficient of Variation
+Standard Deviation / Mean
+
+**Co-efficient of Variation** = 3/10= 0.3
+

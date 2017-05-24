@@ -48,3 +48,4 @@ Standard Deviation / Mean
 
 **Co-efficient of Variation** = 3/10= 0.3
 
+**Population and Samples**

@@ -49,3 +49,10 @@ Standard Deviation / Mean
 **Co-efficient of Variation** = 3/10= 0.3
 
 **Population and Samples**
+
+### Discrete and Continuous
+Discrete : Name (Pradeep, Santosh Kb)
+
+Continous: Pradeep height, KB height
+
+https://stats.stackexchange.com/questions/206/what-is-the-difference-between-discrete-data-and-continuous-data
